@@ -1,0 +1,105 @@
+Script ran successfully (exit code 0). Here's the complete output:
+
+---
+
+**TEAMS:**
+```json
+{"data":{"teams":{"nodes":[{"id":"607834ed-b3e7-4609-9930-cb1f584ee6d8","name":"CAD Interface"}]}}}
+```
+
+**PROJECTS:**
+```json
+{"data":{"projects":{"nodes":[{"id":"e26e9544-9267-441e-bfbe-ab4d20320d74","name":"CAD Interpreter Agent","description":"AI agent that interprets CAD layouts in plain English via Telegram. Supports images, PDFs, DXF files."}]}}}
+```
+
+**ISSUES** — **81 total, no next page** (all fetched). Summary by identifier:
+
+| ID | State | Pri | Title |
+|----|-------|-----|-------|
+| CAD-85 | Backlog | P2 | [P7] Web UI — Docker + deployment configuration |
+| CAD-84 | Backlog | P2 | [P7] Web UI — Basic authentication |
+| CAD-83 | Backlog | P3 | [P7] Web UI — Mobile-responsive layout |
+| CAD-82 | Backlog | P2 | [P7] Web UI — Real-time response streaming (SSE) |
+| CAD-81 | Backlog | P1 | [P7] Web UI — REST API bridge |
+| CAD-80 | Backlog | P2 | [P7] Web UI — Session management and document history |
+| CAD-79 | Backlog | P1 | [P7] Web UI — Q&A chat sidebar |
+| CAD-78 | Backlog | P2 | [P7] Web UI — Annotation overlay renderer |
+| CAD-77 | Backlog | P1 | [P7] Web UI — Point-and-click interaction layer |
+| CAD-76 | Backlog | P1 | [P7] Web UI — CAD image viewer with zoom and pan |
+| CAD-75 | Backlog | P1 | [P7] Web UI — Drag-and-drop file upload |
+| CAD-74 | Backlog | P1 | [P7] Web UI — Project scaffolding (React+Vite+Tailwind) |
+| CAD-73 | Backlog | P3 | [P6] User onboarding: welcome message and usage guide |
+| CAD-72 | Backlog | P3 | [P6] Performance optimization: caching vision analysis |
+| CAD-71 | Backlog | P4 | [P6] Add telemetry and usage metrics |
+| CAD-70 | Backlog | P3 | [P6] Set up CI pipeline (GitHub Actions) |
+| CAD-69 | Backlog | P2 | [P6] Write AGENTS.md project documentation |
+| CAD-68 | Backlog | P2 | [P6] Environment variable management and secrets |
+| CAD-67 | Backlog | P2 | [P6] Create Docker container for Python services |
+| CAD-66 | Backlog | P2 | [P5] Write end-to-end integration tests |
+| CAD-65 | Backlog | P3 | [P5] Add CLI interface for local use without Telegram |
+| CAD-64 | Backlog | P2 | [P5] Implement error recovery and retry logic |
+| CAD-63 | Backlog | P3 | [P5] Add Q&A logging and audit trail |
+| CAD-62 | Backlog | P1 | [P5] Build main agent loop and message dispatcher |
+| CAD-61 | Backlog | P2 | [P5] Implement auto-watch pipeline trigger |
+| CAD-60 | Backlog | P2 | [P5] Build document session manager |
+| CAD-59 | Backlog | P3 | [P4] Write tests for response layer |
+| CAD-58 | Backlog | P3 | [P4] Multi-format export: PDF report generation |
+| CAD-57 | Backlog | P3 | [P4] Add file output: save annotated images and Q&A logs |
+| CAD-56 | Backlog | P2 | [P4] Build Telegram response sender |
+| CAD-55 | Backlog | P2 | [P4] Add gap analysis response card |
+| CAD-54 | Backlog | P1 | [P4] Implement image annotation engine |
+| CAD-53 | Backlog | P1 | [P4] Design plain-language response formatter |
+| CAD-52 | Backlog | P3 | [P3] Write tests for query interface |
+| CAD-51 | Backlog | P3 | [P3] Build disambiguation flow for ambiguous queries |
+| CAD-50 | Backlog | P2 | [P3] Add conversational memory and follow-up handling |
+| CAD-49 | Backlog | P2 | [P3] Implement region-from-text understanding |
+| CAD-48 | Backlog | P1 | [P3] Build point-and-ask mechanism |
+| CAD-47 | Backlog | P1 | [P3] Implement plain-English query router |
+| CAD-46 | Backlog | P2 | [P3] Design conversation manager and session state |
+| CAD-45 | Backlog | P3 | [P2] Write unit tests for vision parser |
+| CAD-44 | Backlog | P2 | [P2] Calibration: map pixel distance to real-world units |
+| CAD-43 | Backlog | P1 | [P2] Gap detection and measurement extraction |
+| CAD-42 | Backlog | P3 | [P2] Implement multi-page PDF and multi-layer DXF handling |
+| CAD-41 | Backlog | P2 | [P2] Build coordinate/grid overlay system |
+| CAD-40 | Backlog | P2 | [P2] Extract structured data from vision output |
+| CAD-39 | Backlog | P1 | [P2] Design system prompt for CAD image analysis |
+| CAD-38 | Backlog | P1 | [P2] Integrate vision LLM API (GPT-4o or Claude Vision) |
+| CAD-37 | Backlog | P3 | [P5] Deployment guide, README, and AGENTS.md |
+| CAD-36 | Backlog | P2 | [P5] End-to-end test suite |
+| CAD-35 | Backlog | P3 | [P5] Performance optimization and caching |
+| CAD-34 | Backlog | P1 | [P5] Configuration management and secrets handling |
+| CAD-33 | Backlog | P1 | [P5] Error handling, alerting and automatic recovery |
+| CAD-32 | Backlog | P2 | [P5] Q&A session logging and audit trail |
+| CAD-31 | Backlog | P1 | [P5] Automated file watcher agent loop with processing queue |
+| CAD-30 | Backlog | P2 | [P4] Response quality: jargon-free plain English post-processor |
+| CAD-29 | Backlog | P3 | [P4] PDF report export |
+| CAD-28 | Backlog | P2 | [P4] Gap analysis and measurement response formatter |
+| CAD-27 | Backlog | P1 | [P4] Annotated image generation (arrows and highlights) |
+| CAD-26 | Backlog | P3 | [P3] Slash command interface (/help, /summary, etc.) |
+| CAD-25 | Backlog | P1 | [P3] Telegram inline Q&A integration |
+| CAD-24 | Backlog | P2 | [P3] Conversational memory and session management |
+| CAD-23 | Backlog | P2 | [P3] Point-and-ask: annotated region query |
+| CAD-22 | Backlog | P1 | [P3] Natural-language Q&A handler |
+| CAD-21 | Backlog | P3 | [P1] Write unit tests for all input handlers |
+| CAD-20 | Backlog | P2 | [P2] Dimension and measurement extraction |
+| CAD-19 | Backlog | P3 | [P1] Input validation and format normalization |
+| CAD-18 | Backlog | P3 | [P2] Coordinate grid overlay and region mapping |
+| CAD-17 | Backlog | P2 | [P1] Add DXF/DWG-to-image rendering service |
+| CAD-16 | Backlog | P1 | [P2] Build structured CAD representation (JSON schema) |
+| CAD-15 | Backlog | P2 | [P1] Add PDF-to-image conversion service |
+| CAD-14 | Backlog | P2 | [P2] Claude Vision fallback and provider abstraction |
+| CAD-13 | Backlog | P3 | [P1] Implement watched folder file detection |
+| CAD-12 | Backlog | P1 | [P2] Integrate GPT-4o Vision API for CAD image analysis |
+| CAD-11 | Backlog | P2 | [P1] Implement Telegram bot photo and file receiver |
+| CAD-10 | Backlog | P2 | [P1] Set up project repo and Node/Python monorepo structure |
+| CAD-9 | Backlog | P3 | [P1] File validation and user-friendly error feedback |
+| CAD-8 | Backlog | P2 | [P1] DXF/DWG parser and renderer |
+| CAD-7 | Backlog | P2 | [P1] PDF-to-image converter |
+| CAD-6 | Backlog | P2 | [P1] Implement watched-folder ingestion pipeline |
+| CAD-5 | Backlog | P1 | [P1] Set up Telegram bot file/photo upload handler |
+
+**Key stats:**
+- **1 team**: CAD Interface (`607834ed-...`)
+- **1 project**: CAD Interpreter Agent (`e26e9544-...`)
+- **81 issues**, all in **Backlog** state, spanning phases P1–P7
+- All full JSON (including descriptions, due dates, timestamps) is saved to `C:\Users\pdangol\devin-gateway\linear_output.json`

@@ -1,0 +1,7 @@
+memory/
+logs/
+.gateway.pid
+config.json
+node_modules/
+*.log
+.cognition/config.local.json

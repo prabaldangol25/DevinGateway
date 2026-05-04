@@ -1,0 +1,56 @@
+{
+    "systemPrompt": "You are a helpful personal AI assistant. Be concise and actionable. When writing to files use the exact paths given.",
+
+    "devin": {
+        "mode": "cli",
+        "command": "devin",
+        "args": ["-p", "--permission-mode", "{permissionMode}", "--prompt-file", "{promptFile}"],
+        "handoffDir": "C:\\Users\\pdangol\\devin-gateway\\handoff",
+        "permissionMode": "auto",
+        "timeoutMinutes": 5,
+        "maxRetries": 1
+    },
+
+    "channels": {
+        "fileInbox": {
+            "enabled": true,
+            "inboxDir":    "C:\\Users\\pdangol\\inbox",
+            "outboxDir":   "C:\\Users\\pdangol\\outbox",
+            "processedDir":"C:\\Users\\pdangol\\processed"
+        },
+
+        "telegram": {
+            "enabled": false,
+            "token": "YOUR_TELEGRAM_BOT_TOKEN",
+            "allowedUsers": []
+        },
+
+        "discord": {
+            "enabled": false,
+            "token": "YOUR_DISCORD_BOT_TOKEN",
+            "prefix": "!devin",
+            "allowedUsers": [],
+            "allowedGuilds": []
+        }
+    },
+
+    "scheduler": {
+        "jobs": [
+            {
+                "name": "Morning Briefing",
+                "schedule": "0 8 * * 1-5",
+                "promptFile": "C:\\Users\\pdangol\\prompts\\morning-briefing.txt",
+                "outputFile": "C:\\Users\\pdangol\\devin-logs\\morning-briefing.md",
+                "conversationId": "scheduler:morning-briefing"
+            }
+        ]
+    },
+
+    "memory": {
+        "maxMessagesPerConversation": 20
+    },
+
+    "logging": {
+        "level": "info"
+    }
+}
