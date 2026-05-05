@@ -1,7 +1,7 @@
 'use strict';
 
 const MemorySQLite  = require('./memory-sqlite');
-const DevinRunner   = require('./devin-runner');
+const WorkerManager = require('./worker-manager');
 const MessageQueue  = require('./queue');
 const Conductor     = require('./conductor');
 const ApprovalManager = require('./approvals');
@@ -18,8 +18,7 @@ class Gateway {
         // SQLite memory (FTS-enabled, replaces JSON memory)
         this.memory = new MemorySQLite(memoryDir, config.memory || {});
 
-        // Devin runner (buffered + streaming)
-        this.runner = new DevinRunner(config.devin || {});
+        this.workers = WorkerManager.fromConfig(config);
 
         // Per-conversation serial queue
         this.queue = new MessageQueue();
@@ -74,7 +73,14 @@ class Gateway {
         // 5. Run Devin
         let response;
         try {
-            response = await this.runner.run(prompt, { permissionMode: permMode });
+            response = await this.workers.run({
+                prompt,
+                permissionMode: permMode,
+                conversationId,
+                channel,
+                userId,
+                crew: crew.name,
+            }, metadata.worker);
         } catch (err) {
             logger.error(`[Gateway] Devin error: ${err.message}`);
             response = `Sorry, I ran into an error processing that: ${err.message}`;
@@ -125,6 +131,7 @@ class Gateway {
         for (const ch of this._channels) {
             if (typeof ch.stop === 'function') await ch.stop();
         }
+        await this.workers.shutdown();
         this.memory.close();
     }
 }
